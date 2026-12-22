@@ -1,5 +1,18 @@
 # Credit Card Default Prediction
-## CMP 23-21 — Major Project
+
+Machine-learning project for predicting whether a credit card customer will default in the next month.
+
+## Main project
+
+The application, source code, data, models, and generated outputs are under [CreditCardDefault/MAJOR_PROJECT/](/C:/Users/ayush/sans%20project/CreditCardDefault/CreditCardDefault/MAJOR_PROJECT).
+
+```bash
+cd CreditCardDefault/MAJOR_PROJECT
+python build.py
+streamlit run app/app.py
+```
+
+See [the project README](</C:/Users/ayush/sans project/CreditCardDefault/CreditCardDefault/MAJOR_PROJECT/README.md>) for setup and results.
 
 ---
 

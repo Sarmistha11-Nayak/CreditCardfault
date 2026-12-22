@@ -6,3 +6,5 @@ venv/
 *.log
 catboost_info/
 .ipynb_checkpoints/
+*.tmp
+.pytest_cache/

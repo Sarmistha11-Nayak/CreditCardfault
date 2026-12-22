@@ -15,8 +15,8 @@ as a Streamlit web application.
 ### Quick Start
 
 ```bash
-# From the project root — installs deps, trains models, generates all outputs
-python run_all.py
+# From the project root — checks dependencies, trains models, and generates outputs
+python build.py
 
 # Then launch the app
 streamlit run app/app.py
@@ -40,12 +40,11 @@ streamlit run app/app.py
 
 ```
 MAJOR_PROJECT/
-├── run_all.py              ← One-shot: install + train + generate docs
+├── build.py                ← Main build and verification entry point
 ├── generate_pptx.py        ← PowerPoint generator
 ├── generate_docx.py        ← DOCX report generator
 ├── requirements.txt
 ├── README.md
-├── PRELIMINARY_GUIDE.md
 ├── data/
 │   └── default_credit_card.xls
 ├── src/
@@ -62,12 +61,18 @@ MAJOR_PROJECT/
 │   └── scaler.pkl
 ├── notebooks/
 │   └── CMP_23_21_clean.ipynb
+├── docs/
+│   ├── PRELIMINARY_GUIDE.md
+│   ├── reports/
+│   └── references/
+├── archive/
+│   └── Older app, script, log, and source variants
 └── outputs/
     ├── figures/            ← All charts (PNG)
     ├── results/
     │   └── model_results.json
-    ├── CMP_23_21_Presentation.pptx
-    └── CMP_23_21_Report.docx
+    ├── CMP_23_21_Final_Presentation.pptx
+    └── CMP_23_21_Final_Report.docx
 ```
 
 ---
