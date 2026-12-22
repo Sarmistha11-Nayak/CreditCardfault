@@ -14,6 +14,9 @@ streamlit run app/app.py
 
 See [the project README](</C:/Users/ayush/sans project/CreditCardDefault/CreditCardDefault/MAJOR_PROJECT/README.md>) for setup and results.
 
+## link :
+https://sarmistha11-nayak-c-creditcarddefaultmajor-projectappapp-4or5pr.streamlit.app/
+
 ---
 
 ### Abstract
