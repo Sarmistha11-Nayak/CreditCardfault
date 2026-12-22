@@ -9,3 +9,4 @@ streamlit==1.35.0
 joblib==1.4.2
 xlrd==2.0.1
 Pillow==10.4.0
+pyarrow==14.0.2
