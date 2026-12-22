@@ -1,0 +1,8 @@
+﻿__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+*.log
+catboost_info/
+.ipynb_checkpoints/

@@ -1,2 +1,4 @@
 # Auto detect text files and perform LF normalization
 * text=auto
+CreditCardDefault/MAJOR_PROJECT/models/all_advanced_models.pkl filter=lfs diff=lfs merge=lfs -text
+CreditCardDefault/MAJOR_PROJECT/models/best_model.pkl filter=lfs diff=lfs merge=lfs -text

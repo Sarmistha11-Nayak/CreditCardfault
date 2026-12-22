@@ -1,0 +1,214 @@
+{
+  "best_model": "Balanced RF",
+  "best_f1": 0.5266,
+  "feature_names": [
+    "LIMIT_BAL",
+    "SEX",
+    "EDUCATION",
+    "MARRIAGE",
+    "AGE",
+    "PAY_0",
+    "PAY_2",
+    "PAY_3",
+    "PAY_4",
+    "PAY_5",
+    "PAY_6",
+    "BILL_AMT1",
+    "BILL_AMT2",
+    "BILL_AMT3",
+    "BILL_AMT4",
+    "BILL_AMT5",
+    "BILL_AMT6",
+    "PAY_AMT1",
+    "PAY_AMT2",
+    "PAY_AMT3",
+    "PAY_AMT4",
+    "PAY_AMT5",
+    "PAY_AMT6",
+    "AVG_BILL",
+    "AVG_PAYMENT",
+    "PAYMENT_RATIO",
+    "UTIL_RATIO",
+    "MAX_DELAY",
+    "DELAY_COUNT",
+    "TOTAL_BILL_AMT",
+    "TOTAL_PAY_AMT"
+  ],
+  "engineered_features": [
+    "AVG_BILL",
+    "AVG_PAYMENT",
+    "PAYMENT_RATIO",
+    "UTIL_RATIO",
+    "MAX_DELAY",
+    "DELAY_COUNT",
+    "TOTAL_BILL_AMT",
+    "TOTAL_PAY_AMT"
+  ],
+  "n_features": 31,
+  "baseline_results": [
+    {
+      "model": "Logistic Regression",
+      "accuracy": 0.8085,
+      "precision": 0.6498,
+      "recall": 0.2909,
+      "f1": 0.4019,
+      "balanced_accuracy": 0.6232,
+      "roc_auc": 0.743,
+      "pr_auc": 0.5047
+    },
+    {
+      "model": "Decision Tree",
+      "accuracy": 0.816,
+      "precision": 0.6667,
+      "recall": 0.3361,
+      "f1": 0.4469,
+      "balanced_accuracy": 0.6442,
+      "roc_auc": 0.7548,
+      "pr_auc": 0.5031
+    },
+    {
+      "model": "Random Forest",
+      "accuracy": 0.816,
+      "precision": 0.6555,
+      "recall": 0.3542,
+      "f1": 0.4599,
+      "balanced_accuracy": 0.6507,
+      "roc_auc": 0.7739,
+      "pr_auc": 0.5577
+    }
+  ],
+  "advanced_results": [
+    {
+      "model": "XGBoost",
+      "accuracy": 0.8045,
+      "precision": 0.5738,
+      "recall": 0.4514,
+      "f1": 0.5053,
+      "balanced_accuracy": 0.6781,
+      "roc_auc": 0.7683,
+      "pr_auc": 0.5468
+    },
+    {
+      "model": "CatBoost",
+      "accuracy": 0.813,
+      "precision": 0.6106,
+      "recall": 0.4265,
+      "f1": 0.5022,
+      "balanced_accuracy": 0.6746,
+      "roc_auc": 0.7731,
+      "pr_auc": 0.5543
+    },
+    {
+      "model": "LightGBM",
+      "accuracy": 0.8115,
+      "precision": 0.6101,
+      "recall": 0.4092,
+      "f1": 0.4899,
+      "balanced_accuracy": 0.6675,
+      "roc_auc": 0.7684,
+      "pr_auc": 0.5459
+    },
+    {
+      "model": "Balanced RF",
+      "accuracy": 0.7612,
+      "precision": 0.4688,
+      "recall": 0.6006,
+      "f1": 0.5266,
+      "balanced_accuracy": 0.7037,
+      "roc_auc": 0.7741,
+      "pr_auc": 0.548
+    },
+    {
+      "model": "TabNet",
+      "accuracy": 0.7218,
+      "precision": 0.4185,
+      "recall": 0.6616,
+      "f1": 0.5127,
+      "balanced_accuracy": 0.7003,
+      "roc_auc": 0.7624,
+      "pr_auc": 0.5115
+    }
+  ],
+  "model_results": [
+    {
+      "model": "Logistic Regression",
+      "accuracy": 0.8085,
+      "precision": 0.6498,
+      "recall": 0.2909,
+      "f1": 0.4019,
+      "balanced_accuracy": 0.6232,
+      "roc_auc": 0.743,
+      "pr_auc": 0.5047
+    },
+    {
+      "model": "Decision Tree",
+      "accuracy": 0.816,
+      "precision": 0.6667,
+      "recall": 0.3361,
+      "f1": 0.4469,
+      "balanced_accuracy": 0.6442,
+      "roc_auc": 0.7548,
+      "pr_auc": 0.5031
+    },
+    {
+      "model": "Random Forest",
+      "accuracy": 0.816,
+      "precision": 0.6555,
+      "recall": 0.3542,
+      "f1": 0.4599,
+      "balanced_accuracy": 0.6507,
+      "roc_auc": 0.7739,
+      "pr_auc": 0.5577
+    },
+    {
+      "model": "XGBoost",
+      "accuracy": 0.8045,
+      "precision": 0.5738,
+      "recall": 0.4514,
+      "f1": 0.5053,
+      "balanced_accuracy": 0.6781,
+      "roc_auc": 0.7683,
+      "pr_auc": 0.5468
+    },
+    {
+      "model": "CatBoost",
+      "accuracy": 0.813,
+      "precision": 0.6106,
+      "recall": 0.4265,
+      "f1": 0.5022,
+      "balanced_accuracy": 0.6746,
+      "roc_auc": 0.7731,
+      "pr_auc": 0.5543
+    },
+    {
+      "model": "LightGBM",
+      "accuracy": 0.8115,
+      "precision": 0.6101,
+      "recall": 0.4092,
+      "f1": 0.4899,
+      "balanced_accuracy": 0.6675,
+      "roc_auc": 0.7684,
+      "pr_auc": 0.5459
+    },
+    {
+      "model": "Balanced RF",
+      "accuracy": 0.7612,
+      "precision": 0.4688,
+      "recall": 0.6006,
+      "f1": 0.5266,
+      "balanced_accuracy": 0.7037,
+      "roc_auc": 0.7741,
+      "pr_auc": 0.548
+    },
+    {
+      "model": "TabNet",
+      "accuracy": 0.7218,
+      "precision": 0.4185,
+      "recall": 0.6616,
+      "f1": 0.5127,
+      "balanced_accuracy": 0.7003,
+      "roc_auc": 0.7624,
+      "pr_auc": 0.5115
+    }
+  ]
+}
